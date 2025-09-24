@@ -1,0 +1,1 @@
+Basic Asteroids game implementation with moving asteroids that wrap around the screen. Uses HTML Canvas for rendering. The game creates 5 asteroids that move in random directions.
